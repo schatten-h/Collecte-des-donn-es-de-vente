@@ -1,4 +1,4 @@
-# Application de Collecte de Données de Vente
+ppp# Application de Collecte de Données de Vente
 
 Une application Streamlit moderne pour collecter et analyser des données de vente.
 
@@ -11,27 +11,12 @@ Une application Streamlit moderne pour collecter et analyser des données de ven
 - 📈 Analyses par zone, âge des clients, et évolution temporelle
 - 📋 Page des conditions d'utilisation
 
-## Installation
-
-1. Créer un environnement virtuel (recommandé) :
-```bash
-python -m venv venv
-source venv/bin/activate  # Sur Windows: venv\Scripts\activate
-```
-
-2. Installer les dépendances :
-```bash
-pip install -r requirements.txt
-```
 
 ## Lancement
 
 ```bash
-streamlit run streamlit_app.py
+https://24g2269-lawou-tenkeu-kuate-harry.streamlit.app
 ```
-
-L'application sera accessible sur http://localhost:8501
-
 ## Structure des données
 
 Le fichier `data/data.csv` contient les colonnes suivantes :
