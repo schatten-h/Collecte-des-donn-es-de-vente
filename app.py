@@ -8,7 +8,7 @@ from datetime import datetime
 # Configuration de la page
 st.set_page_config(
     page_title=" COLLECTE DE DONNEES DE VENTE ",
-    page_icon="(_)",
+    page_icon="(✌️)",
     layout="wide"
 )
 
