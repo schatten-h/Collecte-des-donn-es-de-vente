@@ -1,3 +1,4 @@
+
 ppp# Application de Collecte de Données de Vente
 
 Une application Streamlit moderne pour collecter et analyser des données de vente.
@@ -14,9 +15,9 @@ Une application Streamlit moderne pour collecter et analyser des données de ven
 
 ## Lancement
 
-```bash
+
 https://24g2269-lawou-tenkeu-kuate-harry.streamlit.app
-```
+
 ## Structure des données
 
 Le fichier `data/data.csv` contient les colonnes suivantes :
